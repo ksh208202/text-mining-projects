@@ -1,0 +1,15 @@
+# 원본 데이터 (공공데이터포털에서 직접 내려받기)
+02_petition-topic-modeling/data/*.csv
+02_petition-topic-modeling/data/*.xlsx
+
+# 노트북 실행 시 생성되는 대용량 전처리 파일 (약 27MB)
+02_petition-topic-modeling/outputs/petition_preprocessed.csv
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
